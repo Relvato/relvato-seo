@@ -1,0 +1,36 @@
+{
+  "name": "relvato-seo",
+  "displayName": "Relvato SEO Monitoring",
+  "version": "1.0.0",
+  "description": "SEO monitoring with Relvato's hosted MCP server: your Google Search Console and Bing Webmaster Tools traffic against its usual (clicks, impressions, position, pages in the index, crawl errors), the pages and queries losing ground, and on-site SEO (noindex, robots.txt, canonicals, sitemaps, redirects, hreflang, AI answer engines), with what changed on the site before a drop.",
+  "author": {
+    "name": "Relvato",
+    "email": "contact@relvato.com",
+    "url": "https://www.relvato.com"
+  },
+  "homepage": "https://www.relvato.com/monitoring/search",
+  "repository": "https://github.com/Relvato/relvato-seo",
+  "license": "MIT",
+  "keywords": [
+    "seo",
+    "seo monitoring",
+    "google search console",
+    "bing webmaster tools",
+    "search traffic",
+    "rankings",
+    "indexing",
+    "sitemaps",
+    "robots.txt",
+    "noindex",
+    "canonical",
+    "hreflang",
+    "ai search",
+    "aeo",
+    "mcp"
+  ],
+  "icon": "./assets/logo.png",
+  "documentationUrl": "https://www.relvato.com/monitoring/search",
+  "supportUrl": "https://www.relvato.com/contact",
+  "privacyPolicyUrl": "https://www.relvato.com/privacy",
+  "termsOfServiceUrl": "https://www.relvato.com/terms"
+}

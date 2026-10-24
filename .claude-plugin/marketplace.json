@@ -1,0 +1,16 @@
+{
+  "name": "relvato-seo",
+  "description": "Relvato SEO Monitoring: Google Search Console and Bing traffic, and on-site SEO, with Relvato's hosted MCP server.",
+  "owner": {
+    "name": "Relvato",
+    "email": "contact@relvato.com",
+    "url": "https://www.relvato.com"
+  },
+  "plugins": [
+    {
+      "name": "relvato-seo",
+      "source": "./",
+      "description": "Explain search traffic from Google Search Console and Bing, review on-site SEO, and set up SEO monitoring."
+    }
+  ]
+}
