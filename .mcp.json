@@ -1,8 +1,8 @@
 {
   "mcpServers": {
-    "relvato": {
+    "relvato-seo": {
       "type": "http",
-      "url": "https://app.relvato.com/api/mcp"
+      "url": "https://app.relvato.com/api/mcp/seo"
     }
   }
 }

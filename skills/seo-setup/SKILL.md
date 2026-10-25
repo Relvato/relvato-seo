@@ -14,7 +14,7 @@ Use `$ARGUMENTS` if given. In Claude Code, look for the production URL in the pr
 
 ## 2. Add the site (or reuse it)
 
-Call `list_sites`; if the site is there, use it. Otherwise call `add_site` with the URL and `platform` (`wordpress` or `other`). If the call fails because the user isn't signed in, tell them to sign in to Relvato (there's a free plan): in Claude Code, run `/mcp` and choose the Relvato server; in the Claude apps, open Settings → Connectors → Relvato. Then try again.
+Call `list_sites`; if the site is there, use it. Otherwise call `add_site` with the URL and `platform` (`wordpress` or `other`). If the call fails because the user isn't signed in, tell them to sign in to Relvato (there's a free plan): in Claude Code, run `/mcp` and choose the `relvato-seo` server; in the Claude apps, open Settings → Connectors → Relvato. Then try again.
 
 ## 3. Prove it's yours
 

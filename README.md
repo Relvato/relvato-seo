@@ -51,21 +51,22 @@ claude plugin marketplace add Relvato/relvato-seo
 claude plugin install relvato-seo@relvato-seo
 ```
 
-Then run `/mcp`, choose the Relvato server and sign in.
+Then run `/mcp`, choose the `relvato-seo` server and sign in.
 
 Connecting Google Search Console or Bing Webmaster Tools happens once, in the Relvato dashboard (the site's
 Settings → Search engines), with read-only access.
 
 ## What the plugin connects to
 
-The plugin has no code of its own: it adds Relvato's hosted MCP server (`https://app.relvato.com/api/mcp`) and three
-skills, which are written instructions for Claude. Claude sends your requests to that server only, after you sign in to
+The plugin has no code of its own: it adds Relvato's hosted MCP server, at this plugin's own address
+(`https://app.relvato.com/api/mcp/seo`), and three skills, which are written instructions for Claude. Claude sends your requests to that server only, after you sign in to
 Relvato. Starting runs counts toward your plan's monthly runs, so the skills ask before they start any. How Relvato handles
 your data, including what it reads from Google and Bing, is in the [privacy policy](https://www.relvato.com/privacy).
 
-The server is the same one as Relvato's main plugin and connector, which cover every monitoring group (uptime, checkout,
-security, speed, visual changes, domain and compliance as well as SEO). If you add both, Claude connects to it once, with
-one sign-in.
+It's the same server as Relvato's main plugin and connector, with the same account, sites and tools; they cover every
+monitoring group (uptime, checkout, security, speed, visual changes, domain and compliance as well as SEO). This plugin
+has its own address only so Relvato can tell which plugin a connection came from. If you add both, Claude lists them as
+two servers and you sign in to each once.
 
 ## License
 
