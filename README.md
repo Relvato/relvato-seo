@@ -35,7 +35,7 @@ It works on any website and goes deepest on WordPress and WooCommerce.
 | --- | --- |
 | `/relvato-seo:search-traffic [site] [google\|bing]` | Explains the site's Google Search Console and Bing Webmaster Tools numbers against its usual: clicks, impressions, position, pages in the index, the pages and queries losing ground, crawl errors and sitemaps, and what changed on the site before a drop. |
 | `/relvato-seo:seo-health [site]` | Reviews on-site SEO: noindex, robots.txt, canonicals and titles on key pages, sitemaps, redirects, hreflang, and readiness for AI answer engines, with the fix for each finding. |
-| `/relvato-seo:seo-setup [url]` | Adds the site, proves it's yours (Google Search Console or Bing can vouch for it), adds the SEO monitors, explains connecting Google and Bing, and starts the first runs. |
+| `/relvato-seo:seo-setup [url]` | Adds the site and the SEO monitors, runs the public ones right away and shows the results, then explains what proving the site is yours adds and every way to do it (Google Search Console or Bing can vouch for it), and how to connect Google and Bing. |
 
 You can also just ask, for example "Why did my Google traffic drop last week?" or "Is my sitemap listing the right pages?".
 
