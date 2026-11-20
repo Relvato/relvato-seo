@@ -39,9 +39,10 @@ The answers from `add_site` and `start_monitoring_for_goals` carry a `nextAction
 
 After showing the results, tell the user once what proving ownership adds for this site: `whyProve`, naming two or three of `unlocks` (monitoring on a schedule, alerts when something breaks, …), and saying when one needs a higher plan.
 
-Then list every way to prove it from `proofOptions`, not just one. For SEO users the quickest is often the search engines themselves, and they change nothing on the site:
+Then list every way to prove it from `proofOptions`, not just one. For SEO users the quickest is often the search engines themselves, or Cloudflare when the domain is on it, and they change nothing on the site:
 
 - **Already in Google Search Console as an owner, or verified in Bing Webmaster Tools:** once the user connects that account in the Relvato dashboard (the site's Settings → Search engines), call `verify_site` with `method: "gsc"` or `method: "bing"`. Google counts only an owner of a property that covers the site.
+- **The domain is on Cloudflare** (an active zone in the user's Cloudflare account): nothing changes on the site either. The user connects that Cloudflare account from the site's Relvato page (Settings → Cloudflare; the access is read-only), then call `verify_site` with `method: "cloudflare"`. A zone that's still pending doesn't count. Connecting Cloudflare also adds the **Visitor errors (Cloudflare)** monitor, which watches the server errors real visitors get, from the site's Cloudflare traffic.
 - **Otherwise:** the meta tag (offer to add it to the homepage's `<head>` when the code is in this project, and make the edit only when the user agrees), a DNS TXT record, or the WordPress plugin. Then call `verify_site`.
 
 If `verify_site` isn't ready yet, show its `hint` and wait for the user. Never say ownership is proven before `verify_site` does.

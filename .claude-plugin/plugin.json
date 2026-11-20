@@ -1,7 +1,7 @@
 {
   "name": "relvato-seo",
   "displayName": "Relvato SEO Monitoring",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "SEO monitoring with Relvato's hosted MCP server: your Google Search Console and Bing Webmaster Tools traffic against its usual (clicks, impressions, position, pages in the index, crawl errors), the pages and queries losing ground, and on-site SEO (noindex, robots.txt, canonicals, sitemaps, redirects, hreflang, AI answer engines), with what changed on the site before a drop.",
   "author": {
     "name": "Relvato",
