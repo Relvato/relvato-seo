@@ -12,11 +12,11 @@ Show the user real results before asking them to do anything: run the public mon
 
 ## 1. The site's address
 
-Use `$ARGUMENTS` if given. In Claude Code, look for the production URL in the project (`homepage` in `package.json`, a `CNAME` file, the framework config or the README; don't open `.env` files). Otherwise, or if you find several, ask the user. It must be the live public site.
+Use the address the user gave. If you're working in the site's own code, look for its live address in the project (its homepage field, its domain file, the framework config or the readme), and leave private files alone. Otherwise, or if you find several, ask the user. It must be the live public site.
 
 ## 2. Add the site (or reuse it)
 
-Call `list_sites`; if the site is there, use it. If the account has no site yet, `list_sites` says so: ask for the address if you don't have it. Then call `add_site` with the URL and `platform` (`wordpress` or `other`). If the call fails because the user isn't signed in, tell them to sign in to Relvato (there's a free plan): in Claude Code, run `/mcp` and choose the `relvato-seo` server; in the Claude apps, open Settings → Connectors → Relvato. Then try again.
+Call `list_sites`; if the site is there, use it. If the account has no site yet, `list_sites` says so: ask for the address if you don't have it. Then call `add_site` with the URL and `platform` (`wordpress` or `other`). If the call fails because the user isn't signed in, ask them to connect Relvato in Claude and sign in to Relvato (there's a free plan), then try again.
 
 ## 3. Add the SEO monitors
 
@@ -41,14 +41,14 @@ After showing the results, tell the user once what proving ownership adds for th
 
 Then list every way to prove it from `proofOptions`, not just one. For SEO users the quickest is often the search engines themselves, or Cloudflare when the domain is on it, and they change nothing on the site:
 
-- **Already in Google Search Console as an owner, or verified in Bing Webmaster Tools:** once the user connects that account in the Relvato dashboard (the site's Settings → Search engines), call `verify_site` with `method: "gsc"` or `method: "bing"`. Google counts only an owner of a property that covers the site.
-- **The domain is on Cloudflare** (an active zone in the user's Cloudflare account): nothing changes on the site either. The user connects that Cloudflare account from the site's Relvato page (Settings → Cloudflare; the access is read-only), then call `verify_site` with `method: "cloudflare"`. A zone that's still pending doesn't count. Connecting Cloudflare also adds the **Visitor errors (Cloudflare)** monitor, which watches the server errors real visitors get, from the site's Cloudflare traffic.
-- **Otherwise:** the meta tag (offer to add it to the homepage's `<head>` when the code is in this project, and make the edit only when the user agrees), a DNS TXT record, or the WordPress plugin. Then call `verify_site`.
+- **Already in Google Search Console as an owner, or verified in Bing Webmaster Tools:** once the user connects that account in the Relvato dashboard (on the site's page, under Search engines), call `verify_site` with `method: "gsc"` or `method: "bing"`. Google counts only an owner of a property that covers the site.
+- **The domain is on Cloudflare** (an active zone in the user's Cloudflare account): nothing changes on the site either. The user connects that Cloudflare account from the site's Relvato page (under Cloudflare; the access is read-only), then call `verify_site` with `method: "cloudflare"`. A zone that's still pending doesn't count. Connecting Cloudflare also adds the **Visitor errors (Cloudflare)** monitor, which watches the server errors real visitors get, from the site's Cloudflare traffic.
+- **Otherwise:** the meta tag (offer to add it to the homepage's head section when the code is in this project, and make the edit only when the user agrees), a DNS TXT record, or the WordPress plugin. Then call `verify_site`.
 
 If `verify_site` isn't ready yet, show its `hint` and wait for the user. Never say ownership is proven before `verify_site` does.
 
 ## 6. Connect Google and Bing
 
-The `google-search` and `bing-search` monitors read the site's Google Search Console and Bing Webmaster Tools numbers. The owner connects each one once in the Relvato dashboard (the site's Settings → Search engines); the access is read-only, and the same connection can prove ownership (step 5). You can't connect them from here, so give the user the site's Relvato link.
+The `google-search` and `bing-search` monitors read the site's Google Search Console and Bing Webmaster Tools numbers. The owner connects each one once in the Relvato dashboard (on the site's page, under Search engines); the access is read-only, and the same connection can prove ownership (step 5). You can't connect them from here, so give the user the site's Relvato link.
 
 Finish with a one-line summary of what runs now and what starts once the site is proven, and offer the `seo-health` skill for the on-site findings and the `search-traffic` skill once Google or Bing is connected.
